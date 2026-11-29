@@ -7,6 +7,9 @@
 # overrides it at runtime.
 ARG BASE_IMAGE
 FROM ${BASE_IMAGE}
+
+# Pull in Debian/Ubuntu security fixes newer than the base image.
+RUN apt-get update && apt-get upgrade -y --no-install-recommends && rm -rf /var/lib/apt/lists/*
 ARG HEALTH_PORT=8081
 ENV HEALTHCHECK_PORT=${HEALTH_PORT}
 
