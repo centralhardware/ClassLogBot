@@ -21,7 +21,7 @@ allprojects {
 // Shared version variables
 extra["poiVersion"] = "6.0.0"
 extra["luceneVersion"] = "10.6.0"
-extra["ktorVersion"] = "3.6.1"
+extra["ktorVersion"] = "3.6.2"
 
 // JVM modules; web-frontend is Kotlin Multiplatform (Wasm)
 configure(listOf(project(":common"), project(":bot"), project(":web"))) {
