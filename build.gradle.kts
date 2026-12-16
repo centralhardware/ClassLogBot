@@ -12,9 +12,7 @@ version = "1.0-SNAPSHOT"
 
 allprojects {
     repositories {
-        mavenCentral()
-        google()
-        maven("https://jitpack.io")
+        maven("https://maven.centralhardware.me/public")
     }
 }
 
