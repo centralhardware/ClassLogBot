@@ -42,7 +42,7 @@ dependencies {
     api("dev.inmo:krontab:3.2.0")
 
     // Telegram (brings tgbotapi + kslog transitively)
-    api("com.github.centralhardware:ktgbotapi-commons:6018de0c")
+    api("com.github.centralhardware:ktgbotapi-commons:9f24505bc9")
 
     // Test dependencies
     testImplementation("org.junit.jupiter:junit-jupiter:6.1.3")
